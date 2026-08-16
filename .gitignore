@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 运行产物
+attack_groups_clean.csv
+log.txt
+
+# 本地其他无关项目目录（本目录为多项目工作区，仅推送 attack_groups 相关文件）
+attack-groups-crawler/
+A-deepseek-harness/
+contract-review-assistant/
+daily-tip-generator/
+energy-cycle-calculator/
+image-processing-app/
+images/
+jerusalem-travel/
+library_site/
+mbti-test/
+nebula-player/
+new-media-hotlist/
+noodle-zhongcao-case/
+sales-dashboard/
+sales-dashboard-streamlit/
+screenshots/
+self-heating-rice-zhongcao/
+weather-station-map/
+wenyan-lianliankan/
+
+# 本地无关文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+Api key.txt
+main.js
+style.css
+index.html
+weather_map.py
+weather_stations.csv
+weather_stations_map.html
